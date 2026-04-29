@@ -10,6 +10,7 @@ html{
     scroll-behavior: smooth;
 }
 body{
+    /* border: #131212 solid 1px; */
     margin: 15px;
     font-family: "Urbanist", sans-serif;
     font-optical-sizing: auto; 
@@ -78,6 +79,7 @@ a{
     /* border: solid 2px; */
     padding-top: 50px;
     display: flex;
+    justify-content: space-between;
     padding: 10px;
 }
 
@@ -101,6 +103,7 @@ p{
 
 .landingText{
     width: 90%;
+    padding-right: 40px;
     
 }
 .landingText p span{
@@ -307,6 +310,9 @@ h3{
     width: 190px;
 }
 footer .lineclass{
+    padding-bottom:50px ;
+    padding-top: 150px;
+    /* border: #131212 solid; */
     width: 150px;
 }
 
@@ -330,10 +336,10 @@ footer .lineclass{
 }
 
 .one {
-    background-color: #b15d71;
+    background-color: #c5ab5b7a;
 }
 .two{
-    background-color: #e2ada6;
+    background-color: #e2ada6d9;
 }
 .about{
     /* border: #131212 solid 1px; */
@@ -432,8 +438,50 @@ header nav img{
     height: 20px;
     width: 20px;
     margin-right: 20px;
-
 }
+
+
+/* @media screen and (max-width: 992px){
+
+header a{
+    display: grid;
+    place-content: center;
+    color: #13121200;
+    background-color: #131212;
+    background-image: url(assets/icons/AA.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: solid;
+    background-position: center;
+}
+
+body{
+    width: 100%;
+    border: #131212 solid;
+}
+header{
+    width: 100%;
+    border: #131212 solid;
+}
+.navbar nav{
+    border: #131212 solid;
+    min-width: 300px;
+    border: solid;
+    display: flex;
+    justify-content: space-between;
+    margin-left: auto;
+}
+    
+} */
+    
+    
+
+/* @media screen and (min-width: 768px){
+    
+}
+
+@media screen and (min-width: 992px){
+} */
 
 
 /* MAIN */
